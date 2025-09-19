@@ -1,19 +1,19 @@
 {
-  "name": "n8n-nodes-<...>",
+  "name": "n8n-nodes-binance",
   "version": "0.1.0",
-  "description": "",
+  "description": "Custom n8n node to fetch Binance cryptocurrency prices",
   "keywords": [
     "n8n-community-node-package"
   ],
   "license": "MIT",
   "homepage": "",
   "author": {
-    "name": "",
-    "email": ""
+    "name": "Priyanka",
+    "email": "p.s.priyanka@accenture.com"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/<...>/n8n-nodes-<...>.git"
+    "url": "https://github.com/priyanka-modanwal/n8n-nodes-binance.git"
   },
   "engines": {
     "node": ">=20.15"
